@@ -1,1 +1,1 @@
-![](https://res.cloudinary.com/djclmc80y/image/upload/v1672982515/AirBnB_Schema_epo4ez.png)
+![](https://res.cloudinary.com/djclmc80y/image/upload/v1675129073/db-schema-backend-airbnb_oon0lp.png)
